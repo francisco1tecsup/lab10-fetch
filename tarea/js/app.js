@@ -14,7 +14,12 @@ async function mostrarPosts() {
     if (datos.length == 0) throw new Error(`Error datos: ${datos.length}`)
     console.log("Json Ok");
     // 3. Muestra los títulos en la lista con map, join e innerHTML
-
+    console.log("3. Muestra los títulos en la lista con map, join e innerHTML");
+    console.log("Publicaciones: ", datos.length);
+    lista.innerHTML = datos
+    .map(p => `<li>${p.title}</li>`)
+    .join("");
+    console.log("innerHTML Ok");
   }
   catch (error) {
     // 4. Muestra el mensaje "No se pudo cargar la información"
