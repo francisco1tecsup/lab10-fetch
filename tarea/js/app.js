@@ -9,7 +9,10 @@ async function mostrarPosts() {
     if (!res.ok) throw new Error(`Error HTTP: ${res.status}`)
     console.log("HTTP Ok");
     // 2. Convierte la respuesta a JSON
-
+    console.log("2. Convierte la respuesta a JSON");
+    const datos = await res.json();
+    if (datos.length == 0) throw new Error(`Error datos: ${datos.length}`)
+    console.log("Json Ok");
     // 3. Muestra los títulos en la lista con map, join e innerHTML
 
   }
