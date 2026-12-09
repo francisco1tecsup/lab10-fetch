@@ -23,7 +23,8 @@ async function mostrarPosts() {
   }
   catch (error) {
     // 4. Muestra el mensaje "No se pudo cargar la información"
-
+    lista.innerHTML = "<li>No se pudo cargar la información</li>";
+    console.log("Ocurrió un error:", error.message);
   }
 }
 
